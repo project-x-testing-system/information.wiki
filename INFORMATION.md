@@ -32,7 +32,7 @@
 ## Инструкция если ручками
 - Всё как в инструкции выше до пункта "Тесты прогоняются...."
 
-- Зайти в `Actions`
+- Зайти в `Actions` в своём репозитории
 
 <img width="700" alt="photo3" src="https://github.com/user-attachments/assets/22d3f7df-40ba-42c9-9513-3ca27d455c39" />
 
