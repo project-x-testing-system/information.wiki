@@ -12,23 +12,25 @@
 ## Инструкция общая
 - У вас должен появится свой репозиторий: student-....
 - Клонируйте репозиторий на локалку или можете воспользоваться веб-интерфесом (для клонирования репозитория потребуется токен: Настройки -> Настройки разработчика -> Personal token -> generate token(classic)
-<img width="200" alt="1 фото" src="https://github.com/user-attachments/assets/dd7b5d6f-4bcb-4a28-8835-1f711dc3177f" />
-
-<img width="925" alt="2 фото" src="https://github.com/user-attachments/assets/f2da4556-ecf0-496f-b5f6-441813a62072" />
+<img width="150" alt="photo1" src="https://github.com/user-attachments/assets/dd7b5d6f-4bcb-4a28-8835-1f711dc3177f" />
+<img width="700" alt="photo2" src="https://github.com/user-attachments/assets/f2da4556-ecf0-496f-b5f6-441813a62072" />
 
 - Загрузите файлы лабораторной работы
 - Запушите файлы лабораторной работы на свой репозиторий 
 - Тесты прогоняются при каждом пуше (ветка main - надо ручками)
 - Посмотреть выполнение своих тестов в "Actions" -> "Big data test" -> run-tests
+<img width="700" alt="photo5" src="https://github.com/user-attachments/assets/961132e7-7042-4440-94db-985fd168bcb5" />
 
 ## Инструкция если ручками
 - Всё как в инструкции выше до пункта "Тесты прогоняются...."
 - Зайти в "Actions"
-<img width="900" alt="фото 3" src="https://github.com/user-attachments/assets/22d3f7df-40ba-42c9-9513-3ca27d455c39" />
+<img width="700" alt="photo3" src="https://github.com/user-attachments/assets/22d3f7df-40ba-42c9-9513-3ca27d455c39" />
 
 - Создать новое действие в "Notify..." -> "run workflows"
+<img width="700" alt="photo4" src="https://github.com/user-attachments/assets/a4ce8d50-7a07-4cb9-a869-31b105b1edb4" />
 
 - Посмотреть выполнение своих тестов в "Big data" -> run-tests
+<img width="700" alt="photo5" src="https://github.com/user-attachments/assets/961132e7-7042-4440-94db-985fd168bcb5" />
 
 ## Примечания
 1. Пушить можно из любой ветки
